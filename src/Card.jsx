@@ -4,7 +4,7 @@ const Card = ({ type, id, data }) => {
       style={{
         width: 200,
         borderStyle: "solid",
-        borderRadius: 4,
+        borderRadius: 12,
         borderWidth: 2,
         margin: 4,
         display: "grid",
